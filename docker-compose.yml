@@ -1,0 +1,12 @@
+services:
+  inventory-api:
+    build: .
+    container_name: inventory-api
+    ports:
+      - "8001:8001"
+    networks:
+      - demo-rest_default
+
+networks:
+  demo-rest_default:
+    external: true
